@@ -62,8 +62,6 @@ Q. Exit
 : Q
 ```
 
-**Thank You**
-<hr>
-
-_<p align="center">developed by:</p>_
-# [<p align="center">Rishabh Mudgal</p>](https://github.com/mr-mudgal)
+---
+<p align="center">Thank You</p>
+<pre align="center">⎬coded by⎨ ⌘‣ <a href="https://github.com/mr-mudgal" style="color: green; text-decoration: none">Mr. Mudgal</a> | <a href="https://linkedin.com/in/mr-mudgal" style="color: green; text-decoration: none">LinkedIn</a><br>Code with Intent;<br>Ship with Reliability.</pre>
